@@ -1,0 +1,2520 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "40ff2fcaab9a44fc45f1845aa4c77eca",
+      "name": "clock",
+      "position": {
+        "x": 204,
+        "y": 151
+      }
+    },
+    {
+      "id": "670c3c8a85a63deeba9f527cf5523546",
+      "name": "euclid",
+      "position": {
+        "x": 474,
+        "y": 152
+      }
+    },
+    {
+      "id": "27eb39c647d7e8a5ac3f76dffd579fea",
+      "name": "euclid",
+      "position": {
+        "x": 474,
+        "y": 401
+      }
+    },
+    {
+      "id": "09a6774d10d8042c6dfb1edc43ab6142",
+      "name": "euclid",
+      "position": {
+        "x": 472,
+        "y": 648
+      }
+    },
+    {
+      "id": "4478f7b0532c87edfeed98b65fb4e0a5",
+      "name": "adsr",
+      "position": {
+        "x": 332,
+        "y": 150
+      },
+      "parentId": "687c18f59ad60ef91e4b5d8f6e965a09"
+    },
+    {
+      "id": "3b5f22e3a902dd969e793f1f9cbf9a71",
+      "name": "noise",
+      "position": {
+        "x": 331,
+        "y": 101
+      },
+      "parentId": "687c18f59ad60ef91e4b5d8f6e965a09"
+    },
+    {
+      "id": "65c8568792236c539417a5c917629d6d",
+      "name": "filter",
+      "position": {
+        "x": 581,
+        "y": 101
+      },
+      "parentId": "687c18f59ad60ef91e4b5d8f6e965a09"
+    },
+    {
+      "id": "a7ee7dae9d0bf3ee4bf0718d74960ffa",
+      "name": "gain",
+      "position": {
+        "x": 1030,
+        "y": 104
+      },
+      "parentId": "687c18f59ad60ef91e4b5d8f6e965a09"
+    },
+    {
+      "id": "1952dcae77a863a521112031b657f05c",
+      "name": "gain",
+      "position": {
+        "x": 1594,
+        "y": 166
+      },
+      "label": "master"
+    },
+    {
+      "id": "39772dfcae68ac41a5041c7b68aa17b9",
+      "name": "out",
+      "position": {
+        "x": 1595,
+        "y": 222
+      }
+    },
+    {
+      "id": "0739ada5435c22f4db212d077e71bc76",
+      "name": "gain",
+      "position": {
+        "x": 330,
+        "y": 274
+      },
+      "parentId": "687c18f59ad60ef91e4b5d8f6e965a09"
+    },
+    {
+      "id": "687c18f59ad60ef91e4b5d8f6e965a09",
+      "name": "group",
+      "group": true,
+      "position": {
+        "x": 812,
+        "y": 150.4
+      },
+      "label": "hihat"
+    },
+    {
+      "id": "c10d2e01f6669ebafd56c4374fdbc01b",
+      "name": "inlet",
+      "position": {
+        "x": 50,
+        "y": 101
+      },
+      "parentId": "687c18f59ad60ef91e4b5d8f6e965a09"
+    },
+    {
+      "id": "4cc6c2e64819ee263b923de796fcf828",
+      "name": "outlet",
+      "position": {
+        "x": 1294,
+        "y": 100
+      },
+      "parentId": "687c18f59ad60ef91e4b5d8f6e965a09"
+    },
+    {
+      "id": "7233897338ca1e4a56b1c37351b3bd12",
+      "name": "inlet",
+      "position": {
+        "x": 50,
+        "y": 221
+      },
+      "parentId": "687c18f59ad60ef91e4b5d8f6e965a09",
+      "label": "open"
+    },
+    {
+      "id": "ee5c200c7dfbf585b7e48f758fb54943",
+      "name": "reverb",
+      "position": {
+        "x": 1359,
+        "y": 167
+      }
+    },
+    {
+      "id": "341b4a3fd377fc9e329f9c8cdbf8335a",
+      "name": "kick",
+      "group": true,
+      "position": {
+        "x": 795,
+        "y": 396
+      }
+    },
+    {
+      "id": "4340f5e94ae5b27ddc6627f0d330a392",
+      "name": "inlet",
+      "position": {
+        "x": 490,
+        "y": 276
+      },
+      "parentId": "341b4a3fd377fc9e329f9c8cdbf8335a",
+      "label": "gate"
+    },
+    {
+      "id": "c17db95a46e63d38be882792099e1a75",
+      "name": "adsr",
+      "position": {
+        "x": 740,
+        "y": 276
+      },
+      "parentId": "341b4a3fd377fc9e329f9c8cdbf8335a",
+      "label": "amp"
+    },
+    {
+      "id": "8b05afc22cce1f0a4182e3a7ef525670",
+      "name": "gain",
+      "position": {
+        "x": 1019,
+        "y": 272
+      },
+      "parentId": "341b4a3fd377fc9e329f9c8cdbf8335a",
+      "label": "vca"
+    },
+    {
+      "id": "b443f7dd975ee5d48a107aaddaa77aea",
+      "name": "outlet",
+      "position": {
+        "x": 1269,
+        "y": 272
+      },
+      "parentId": "341b4a3fd377fc9e329f9c8cdbf8335a"
+    },
+    {
+      "id": "519d8fe0efe93dd86d522610c10a4fd9",
+      "name": "adsr",
+      "position": {
+        "x": 740,
+        "y": 455
+      },
+      "parentId": "341b4a3fd377fc9e329f9c8cdbf8335a",
+      "label": "pitch"
+    },
+    {
+      "id": "952d2f3431aa2ee8b2a391ad5b609ef3",
+      "name": "gain",
+      "position": {
+        "x": 990,
+        "y": 455
+      },
+      "parentId": "341b4a3fd377fc9e329f9c8cdbf8335a",
+      "label": "depth"
+    },
+    {
+      "id": "aa9920b0cf4978e0d3ff0264bd58ccfd",
+      "name": "oscillator",
+      "position": {
+        "x": 1240,
+        "y": 455
+      },
+      "parentId": "341b4a3fd377fc9e329f9c8cdbf8335a",
+      "label": "body"
+    },
+    {
+      "id": "55ad4a1b191dd7a5f5079688dccd83d7",
+      "name": "inlet",
+      "position": {
+        "x": 490,
+        "y": 634
+      },
+      "parentId": "341b4a3fd377fc9e329f9c8cdbf8335a",
+      "label": "accent"
+    },
+    {
+      "id": "42e474c533922bb0ea8ab1fe7387a051",
+      "name": "gain",
+      "position": {
+        "x": 740,
+        "y": 634
+      },
+      "parentId": "341b4a3fd377fc9e329f9c8cdbf8335a"
+    },
+    {
+      "id": "2294014f3401c4a4d31ec8ece57eaa51",
+      "name": "snare",
+      "group": true,
+      "position": {
+        "x": 786,
+        "y": 656
+      }
+    },
+    {
+      "id": "8343e8111d2072000449f93bda66a0da",
+      "name": "noise",
+      "position": {
+        "x": 50,
+        "y": 100
+      },
+      "parentId": "2294014f3401c4a4d31ec8ece57eaa51"
+    },
+    {
+      "id": "7f1eafb2125ba0a762cb18f2585a09a3",
+      "name": "filter",
+      "position": {
+        "x": 300,
+        "y": 100
+      },
+      "parentId": "2294014f3401c4a4d31ec8ece57eaa51",
+      "label": "hp"
+    },
+    {
+      "id": "73d124b33c217ef66cf2cd3a55e692db",
+      "name": "filter",
+      "position": {
+        "x": 550,
+        "y": 100
+      },
+      "parentId": "2294014f3401c4a4d31ec8ece57eaa51",
+      "label": "bp"
+    },
+    {
+      "id": "5766b3780491735a396a311354f3f07f",
+      "name": "gain",
+      "position": {
+        "x": 800,
+        "y": 100
+      },
+      "parentId": "2294014f3401c4a4d31ec8ece57eaa51",
+      "label": "snap"
+    },
+    {
+      "id": "c32ab1b6707e6e416bbc80d1db8d3d95",
+      "name": "outlet",
+      "position": {
+        "x": 1050,
+        "y": 100
+      },
+      "parentId": "2294014f3401c4a4d31ec8ece57eaa51"
+    },
+    {
+      "id": "aa4fc4fa6af0d2f24887390bd6e3241b",
+      "name": "oscillator",
+      "position": {
+        "x": 50,
+        "y": 301
+      },
+      "parentId": "2294014f3401c4a4d31ec8ece57eaa51",
+      "label": "body"
+    },
+    {
+      "id": "d99020c52750e68dc7071f62c4f0f05a",
+      "name": "gain",
+      "position": {
+        "x": 300,
+        "y": 301
+      },
+      "parentId": "2294014f3401c4a4d31ec8ece57eaa51",
+      "label": "tone"
+    },
+    {
+      "id": "5438435c37cc756e6fcb076890e862d3",
+      "name": "inlet",
+      "position": {
+        "x": 50,
+        "y": 458
+      },
+      "parentId": "2294014f3401c4a4d31ec8ece57eaa51",
+      "label": "gate"
+    },
+    {
+      "id": "5f0e8c53fdda6cd3fcdcf6e49446741b",
+      "name": "adsr",
+      "position": {
+        "x": 300,
+        "y": 458
+      },
+      "parentId": "2294014f3401c4a4d31ec8ece57eaa51",
+      "label": "snap"
+    },
+    {
+      "id": "d180bf67e2ab9281e334045b284a7860",
+      "name": "adsr",
+      "position": {
+        "x": 300,
+        "y": 637
+      },
+      "parentId": "2294014f3401c4a4d31ec8ece57eaa51",
+      "label": "tone"
+    },
+    {
+      "id": "038c4e9a9b853fa763d1e4f65bea62d9",
+      "name": "inlet",
+      "position": {
+        "x": 50,
+        "y": 816
+      },
+      "parentId": "2294014f3401c4a4d31ec8ece57eaa51",
+      "label": "accent"
+    },
+    {
+      "id": "6ecce38f713d9d123ebdf8524bfd9a09",
+      "name": "gain",
+      "position": {
+        "x": 300,
+        "y": 816
+      },
+      "parentId": "2294014f3401c4a4d31ec8ece57eaa51"
+    }
+  ],
+  "params": [
+    {
+      "id": "84f0bb64a52fd9b9b09b534805e61f98",
+      "parentId": "40ff2fcaab9a44fc45f1845aa4c77eca",
+      "name": "bpm",
+      "unit": "bpm",
+      "dataType": "number",
+      "type": "input",
+      "written": "0",
+      "value": 0
+    },
+    {
+      "id": "87aa7177e2063cf63d217ded732e7bf1",
+      "parentId": "40ff2fcaab9a44fc45f1845aa4c77eca",
+      "name": "pulseWidth",
+      "dataType": "number",
+      "type": "input",
+      "min": 0,
+      "max": 1,
+      "value": 0.5
+    },
+    {
+      "id": "da3e6b14bbdd6ccc245484a3e03eb75d",
+      "parentId": "40ff2fcaab9a44fc45f1845aa4c77eca",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "7958650e03e5bb5ddf81d929e9e712af",
+      "parentId": "670c3c8a85a63deeba9f527cf5523546",
+      "name": "input",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "9c26fbb5ccd03645e9b1b20f2c57eadd",
+      "parentId": "670c3c8a85a63deeba9f527cf5523546",
+      "name": "reset",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "292414aad61ad9fb2ef3a4fba98304b7",
+      "parentId": "670c3c8a85a63deeba9f527cf5523546",
+      "name": "steps",
+      "type": "input",
+      "dataType": "number",
+      "min": 1,
+      "max": 32,
+      "value": 8
+    },
+    {
+      "id": "0634a039ad3027536eef3c25d0524c84",
+      "parentId": "670c3c8a85a63deeba9f527cf5523546",
+      "name": "density",
+      "type": "input",
+      "dataType": "number",
+      "min": 0,
+      "max": 32,
+      "written": "6",
+      "value": 6
+    },
+    {
+      "id": "f1b4df254e281701457de2604d928c4a",
+      "parentId": "670c3c8a85a63deeba9f527cf5523546",
+      "name": "accents",
+      "type": "input",
+      "dataType": "number",
+      "min": 0,
+      "max": 32,
+      "written": "2",
+      "value": 2
+    },
+    {
+      "id": "1f1472b16666b9ca7edd9b0e8aa3c837",
+      "parentId": "670c3c8a85a63deeba9f527cf5523546",
+      "name": "rotation",
+      "type": "input",
+      "dataType": "number",
+      "min": -31,
+      "max": 31,
+      "value": 0
+    },
+    {
+      "id": "a6764df709ecfdbc3e217bd9e309551b",
+      "parentId": "670c3c8a85a63deeba9f527cf5523546",
+      "name": "repeats",
+      "type": "input",
+      "dataType": "number",
+      "min": 1,
+      "max": 32,
+      "value": 1
+    },
+    {
+      "id": "4385a91fb4e3a840327795ba64148f85",
+      "parentId": "670c3c8a85a63deeba9f527cf5523546",
+      "name": "output",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "af8e27c6638fdc8f17787503cb31c30c",
+      "parentId": "670c3c8a85a63deeba9f527cf5523546",
+      "name": "accent",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "a97221887531c5dca5450b9a4aeac733",
+      "parentId": "670c3c8a85a63deeba9f527cf5523546",
+      "name": "inverted",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "5311cf6f765523bde2cedb6fe592df52",
+      "parentId": "670c3c8a85a63deeba9f527cf5523546",
+      "name": "cycle",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "b145a97d11fcfa7c2b433c46a7323a15",
+      "parentId": "27eb39c647d7e8a5ac3f76dffd579fea",
+      "name": "input",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "b953354c64a46ba05cad57facb9c4f0f",
+      "parentId": "27eb39c647d7e8a5ac3f76dffd579fea",
+      "name": "reset",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "479097a6e7bd519e179d3722613c58af",
+      "parentId": "27eb39c647d7e8a5ac3f76dffd579fea",
+      "name": "steps",
+      "type": "input",
+      "dataType": "number",
+      "min": 1,
+      "max": 32,
+      "value": 8
+    },
+    {
+      "id": "7be8aa7ec6f0d2690b6f582c53e43d78",
+      "parentId": "27eb39c647d7e8a5ac3f76dffd579fea",
+      "name": "density",
+      "type": "input",
+      "dataType": "number",
+      "min": 0,
+      "max": 32,
+      "value": 3
+    },
+    {
+      "id": "ac163eede58f20364670136bb105aeb3",
+      "parentId": "27eb39c647d7e8a5ac3f76dffd579fea",
+      "name": "accents",
+      "type": "input",
+      "dataType": "number",
+      "min": 0,
+      "max": 32,
+      "written": "1",
+      "value": 1
+    },
+    {
+      "id": "e068dbb6fd99dbb71787c379f96888a4",
+      "parentId": "27eb39c647d7e8a5ac3f76dffd579fea",
+      "name": "rotation",
+      "type": "input",
+      "dataType": "number",
+      "min": -31,
+      "max": 31,
+      "value": 0
+    },
+    {
+      "id": "44f12470eda8cd13c4546828289b86ae",
+      "parentId": "27eb39c647d7e8a5ac3f76dffd579fea",
+      "name": "repeats",
+      "type": "input",
+      "dataType": "number",
+      "min": 1,
+      "max": 32,
+      "value": 1
+    },
+    {
+      "id": "9a64f3c1e1f35baebdaa155322f0fdfa",
+      "parentId": "27eb39c647d7e8a5ac3f76dffd579fea",
+      "name": "output",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "0809a6e6e64af63c0b3f909be37fbfb6",
+      "parentId": "27eb39c647d7e8a5ac3f76dffd579fea",
+      "name": "accent",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "5dbb0ee2d962ca9b9c1b305650b2f930",
+      "parentId": "27eb39c647d7e8a5ac3f76dffd579fea",
+      "name": "inverted",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "692c009f666e85ce4117348c8eaf6c30",
+      "parentId": "27eb39c647d7e8a5ac3f76dffd579fea",
+      "name": "cycle",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "801d2e6f868fa1f040a29fa0ece90673",
+      "parentId": "09a6774d10d8042c6dfb1edc43ab6142",
+      "name": "input",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "205ab9c60b55fe5c34d6a18087d88c5b",
+      "parentId": "09a6774d10d8042c6dfb1edc43ab6142",
+      "name": "reset",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "4277bd19d36839579a6b22719953e154",
+      "parentId": "09a6774d10d8042c6dfb1edc43ab6142",
+      "name": "steps",
+      "type": "input",
+      "dataType": "number",
+      "min": 1,
+      "max": 32,
+      "written": "8",
+      "value": 8
+    },
+    {
+      "id": "a2b47dd165632bf60155f2c54e2561c9",
+      "parentId": "09a6774d10d8042c6dfb1edc43ab6142",
+      "name": "density",
+      "type": "input",
+      "dataType": "number",
+      "min": 0,
+      "max": 32,
+      "written": "2",
+      "value": 2
+    },
+    {
+      "id": "98af013270e7ead467b7b61e68d5e376",
+      "parentId": "09a6774d10d8042c6dfb1edc43ab6142",
+      "name": "accents",
+      "type": "input",
+      "dataType": "number",
+      "min": 0,
+      "max": 32,
+      "written": "1",
+      "value": 1
+    },
+    {
+      "id": "d3dfc7e6a86d2975451e281626810f96",
+      "parentId": "09a6774d10d8042c6dfb1edc43ab6142",
+      "name": "rotation",
+      "type": "input",
+      "dataType": "number",
+      "min": -31,
+      "max": 31,
+      "written": "2",
+      "value": 2
+    },
+    {
+      "id": "11474463cd117c6f81f9853bc3aee4da",
+      "parentId": "09a6774d10d8042c6dfb1edc43ab6142",
+      "name": "repeats",
+      "type": "input",
+      "dataType": "number",
+      "min": 1,
+      "max": 32,
+      "value": 1
+    },
+    {
+      "id": "d1f19b493b525c8d8c0cf230b692d221",
+      "parentId": "09a6774d10d8042c6dfb1edc43ab6142",
+      "name": "output",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "22442521ad26192f2e79a22fd9438ffe",
+      "parentId": "09a6774d10d8042c6dfb1edc43ab6142",
+      "name": "accent",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "dd8500fbc4eefa31ffd50232526d215e",
+      "parentId": "09a6774d10d8042c6dfb1edc43ab6142",
+      "name": "inverted",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "cec6dea90204804f7afa6e0fb4afadda",
+      "parentId": "09a6774d10d8042c6dfb1edc43ab6142",
+      "name": "cycle",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "aa8e79a1000038142ff568e98e86c77e",
+      "parentId": "4478f7b0532c87edfeed98b65fb4e0a5",
+      "name": "input",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "32c9e70d1317231f63dbe1ba9b91f7b5",
+      "parentId": "4478f7b0532c87edfeed98b65fb4e0a5",
+      "name": "attack",
+      "unit": "s",
+      "type": "input",
+      "dataType": "number",
+      "value": 0.01
+    },
+    {
+      "id": "3e5c8785a1cba0a8e09d60349660a3c1",
+      "parentId": "4478f7b0532c87edfeed98b65fb4e0a5",
+      "name": "decay",
+      "unit": "s",
+      "type": "input",
+      "dataType": "number",
+      "value": 0.1
+    },
+    {
+      "id": "a3d4f68189182fe74e7fd74e76363875",
+      "parentId": "4478f7b0532c87edfeed98b65fb4e0a5",
+      "name": "sustain",
+      "type": "input",
+      "dataType": "number",
+      "written": "0",
+      "value": 0
+    },
+    {
+      "id": "6f0243b1944304e809f6f8f693b7f408",
+      "parentId": "4478f7b0532c87edfeed98b65fb4e0a5",
+      "name": "release",
+      "unit": "s",
+      "type": "input",
+      "dataType": "number",
+      "value": 0.3
+    },
+    {
+      "id": "4bcb3b379445a286320c6d00a7d3a7ad",
+      "parentId": "4478f7b0532c87edfeed98b65fb4e0a5",
+      "name": "output",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "092f9bf9f319cfe73b7a41a61025ae4b",
+      "parentId": "3b5f22e3a902dd969e793f1f9cbf9a71",
+      "name": "output",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "b7a3042c811df5af65fffed2c57af07f",
+      "parentId": "65c8568792236c539417a5c917629d6d",
+      "name": "input",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "e44e0c54b247666d964e0a53cb25530f",
+      "parentId": "65c8568792236c539417a5c917629d6d",
+      "name": "shape",
+      "options": [
+        {
+          "label": "Lowpass",
+          "value": "lowpass"
+        },
+        {
+          "label": "Highpass",
+          "value": "highpass"
+        },
+        {
+          "label": "Bandpass",
+          "value": "bandpass"
+        },
+        {
+          "label": "Lowshelf",
+          "value": "lowshelf"
+        },
+        {
+          "label": "Highshelf",
+          "value": "highshelf"
+        },
+        {
+          "label": "Peaking",
+          "value": "peaking"
+        },
+        {
+          "label": "Notch",
+          "value": "notch"
+        },
+        {
+          "label": "Allpass",
+          "value": "allpass"
+        }
+      ],
+      "dataType": "string",
+      "type": "input",
+      "value": "bandpass"
+    },
+    {
+      "id": "a103d1671544e2a8c22172d87e4b6804",
+      "parentId": "65c8568792236c539417a5c917629d6d",
+      "name": "frequency",
+      "unit": "hz",
+      "dataType": "number",
+      "type": "input",
+      "written": "17000",
+      "value": 17000
+    },
+    {
+      "id": "732372ddf558025e19bcafbf30b51792",
+      "parentId": "65c8568792236c539417a5c917629d6d",
+      "name": "detune",
+      "dataType": "number",
+      "type": "input",
+      "value": 0
+    },
+    {
+      "id": "b902601667a5d104efea992e4aefad8c",
+      "parentId": "65c8568792236c539417a5c917629d6d",
+      "name": "q",
+      "dataType": "number",
+      "type": "input",
+      "min": 1,
+      "value": 1
+    },
+    {
+      "id": "e696608550b2e11f3c28659f9520bc73",
+      "parentId": "65c8568792236c539417a5c917629d6d",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "value": 0
+    },
+    {
+      "id": "0891e779b752334e1330b266956abf14",
+      "parentId": "65c8568792236c539417a5c917629d6d",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "7efca0e7512453beeba6892a38672911",
+      "parentId": "a7ee7dae9d0bf3ee4bf0718d74960ffa",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "9e98024a183a020f4d9b992cdcb246d6",
+      "parentId": "a7ee7dae9d0bf3ee4bf0718d74960ffa",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "written": "0",
+      "value": 0
+    },
+    {
+      "id": "6120ea695736caf21b79e1fdf2833ffd",
+      "parentId": "a7ee7dae9d0bf3ee4bf0718d74960ffa",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "169c7843120af29d6146e655e4df323d",
+      "parentId": "1952dcae77a863a521112031b657f05c",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "493a5bf366314ca54461e91d4c48a0df",
+      "parentId": "1952dcae77a863a521112031b657f05c",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "value": 1
+    },
+    {
+      "id": "209986a1648d09a1368e42cab0fe7862",
+      "parentId": "1952dcae77a863a521112031b657f05c",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "c53b8c2a6107000d9f8361d83692889e",
+      "parentId": "39772dfcae68ac41a5041c7b68aa17b9",
+      "name": "input",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "18ba44532f6f596cc6224fcb26f8169c",
+      "parentId": "0739ada5435c22f4db212d077e71bc76",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "81b031a5a3d3070446b7e077d3dfdeab",
+      "parentId": "0739ada5435c22f4db212d077e71bc76",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "written": "0.4",
+      "value": 0.4
+    },
+    {
+      "id": "63af94e1be9a50bcbc895ba822a76a54",
+      "parentId": "0739ada5435c22f4db212d077e71bc76",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "cb9403cf80b5cc40e25f15b292b03149",
+      "parentId": "c10d2e01f6669ebafd56c4374fdbc01b",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "393803113cf14bfa4586cbd7e4be9902",
+      "parentId": "c10d2e01f6669ebafd56c4374fdbc01b",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "22e85d9434df18fdec673087d7f2faff",
+      "parentId": "4cc6c2e64819ee263b923de796fcf828",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "89ab79a42846b39c123333aac4db9c58",
+      "parentId": "4cc6c2e64819ee263b923de796fcf828",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "aad4352bcb70f849c751eafae53041d2",
+      "parentId": "7233897338ca1e4a56b1c37351b3bd12",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "688f5f5468c9dba7c3c3f327fb39b125",
+      "parentId": "7233897338ca1e4a56b1c37351b3bd12",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "f2e8be5b16c01a42994cdd12fa260676",
+      "parentId": "ee5c200c7dfbf585b7e48f758fb54943",
+      "name": "input",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "dcbbd64ea71eee91b1501ebf535be1bf",
+      "parentId": "ee5c200c7dfbf585b7e48f758fb54943",
+      "name": "size",
+      "type": "input",
+      "dataType": "number",
+      "min": 0,
+      "max": 1,
+      "value": 0.5
+    },
+    {
+      "id": "c40290926147903199fb2c07a40350e2",
+      "parentId": "ee5c200c7dfbf585b7e48f758fb54943",
+      "name": "damping",
+      "type": "input",
+      "dataType": "number",
+      "min": 0,
+      "max": 1,
+      "value": 0.5
+    },
+    {
+      "id": "d48f927152f9d6b2aa38ce33c3f188d8",
+      "parentId": "ee5c200c7dfbf585b7e48f758fb54943",
+      "name": "width",
+      "type": "input",
+      "dataType": "number",
+      "min": 0,
+      "max": 1,
+      "value": 1
+    },
+    {
+      "id": "3b81e4acecaf196ed3a04f98941acbb5",
+      "parentId": "ee5c200c7dfbf585b7e48f758fb54943",
+      "name": "mix",
+      "type": "input",
+      "dataType": "number",
+      "min": 0,
+      "max": 1,
+      "value": 0.3
+    },
+    {
+      "id": "223d872ab411bcd65f5e5c57a64e023d",
+      "parentId": "ee5c200c7dfbf585b7e48f758fb54943",
+      "name": "output",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "37f056d752bf342986311e99e175274d",
+      "parentId": "4340f5e94ae5b27ddc6627f0d330a392",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "867b1d3da3bd7d90d155749429bd108f",
+      "parentId": "4340f5e94ae5b27ddc6627f0d330a392",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "ed64fb67087ac09a2e870b86c52ea44a",
+      "parentId": "c17db95a46e63d38be882792099e1a75",
+      "name": "input",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "ad0ee388a7b4d50bfae503f4308bdd5c",
+      "parentId": "c17db95a46e63d38be882792099e1a75",
+      "name": "attack",
+      "unit": "s",
+      "type": "input",
+      "dataType": "number",
+      "written": "1ms",
+      "value": 0.001
+    },
+    {
+      "id": "8a8cfe82fa7fab33d3a28f8e82cfb762",
+      "parentId": "c17db95a46e63d38be882792099e1a75",
+      "name": "decay",
+      "unit": "s",
+      "type": "input",
+      "dataType": "number",
+      "written": "350ms",
+      "value": 0.35000000000000003
+    },
+    {
+      "id": "110e169e8232edac2b68a269aa7c9c76",
+      "parentId": "c17db95a46e63d38be882792099e1a75",
+      "name": "sustain",
+      "type": "input",
+      "dataType": "number",
+      "written": "0",
+      "value": 0
+    },
+    {
+      "id": "b7c519f78d3270a145addb88c28f13c1",
+      "parentId": "c17db95a46e63d38be882792099e1a75",
+      "name": "release",
+      "unit": "s",
+      "type": "input",
+      "dataType": "number",
+      "written": "100ms",
+      "value": 0.1
+    },
+    {
+      "id": "6f4f73927cffe8e28052434a98d766f8",
+      "parentId": "c17db95a46e63d38be882792099e1a75",
+      "name": "output",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "fb2f7111d4abc1033445c967ff1c6a6c",
+      "parentId": "8b05afc22cce1f0a4182e3a7ef525670",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "9a84d6889eb82644ec3f7fdeca026613",
+      "parentId": "8b05afc22cce1f0a4182e3a7ef525670",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "written": "0",
+      "value": 0
+    },
+    {
+      "id": "8cd75b607e2bed7d78ecac468e3791dc",
+      "parentId": "8b05afc22cce1f0a4182e3a7ef525670",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "918c98acbaa9376ca1ff87f1adc2df42",
+      "parentId": "b443f7dd975ee5d48a107aaddaa77aea",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "85b762c4a55bf310703eaada23b248a4",
+      "parentId": "b443f7dd975ee5d48a107aaddaa77aea",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "89043ee1c3e081ab8b9795ddbdda1936",
+      "parentId": "519d8fe0efe93dd86d522610c10a4fd9",
+      "name": "input",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "7e4332b3ecb2db9e094aac3e18b79c92",
+      "parentId": "519d8fe0efe93dd86d522610c10a4fd9",
+      "name": "attack",
+      "unit": "s",
+      "type": "input",
+      "dataType": "number",
+      "written": "1ms",
+      "value": 0.001
+    },
+    {
+      "id": "f4036a7b20114dc78b36348ac2eb7061",
+      "parentId": "519d8fe0efe93dd86d522610c10a4fd9",
+      "name": "decay",
+      "unit": "s",
+      "type": "input",
+      "dataType": "number",
+      "written": "40ms",
+      "value": 0.04
+    },
+    {
+      "id": "532fd52cd58cfa4ccf68cc8d59700bb1",
+      "parentId": "519d8fe0efe93dd86d522610c10a4fd9",
+      "name": "sustain",
+      "type": "input",
+      "dataType": "number",
+      "written": "0",
+      "value": 0
+    },
+    {
+      "id": "468d552ce2d2117b2e4494cdb5f31f1c",
+      "parentId": "519d8fe0efe93dd86d522610c10a4fd9",
+      "name": "release",
+      "unit": "s",
+      "type": "input",
+      "dataType": "number",
+      "written": "40ms",
+      "value": 0.04
+    },
+    {
+      "id": "09452d2bb4cb736697f09f1574c6dd89",
+      "parentId": "519d8fe0efe93dd86d522610c10a4fd9",
+      "name": "output",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "8beb87a86f1cb238c75c92f96dd6c940",
+      "parentId": "952d2f3431aa2ee8b2a391ad5b609ef3",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "416c6d54739898adb78ec2a3ce2b8068",
+      "parentId": "952d2f3431aa2ee8b2a391ad5b609ef3",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "written": "180",
+      "value": 180
+    },
+    {
+      "id": "e8b0bdcbb7986fcf694427336bf8911b",
+      "parentId": "952d2f3431aa2ee8b2a391ad5b609ef3",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "1b8f5436fca0e49df7bbd8cf5ac2e89d",
+      "parentId": "aa9920b0cf4978e0d3ff0264bd58ccfd",
+      "name": "shape",
+      "dataType": "string",
+      "type": "input",
+      "options": [
+        {
+          "label": "Sine",
+          "value": "sine"
+        },
+        {
+          "label": "Triangle",
+          "value": "triangle"
+        },
+        {
+          "label": "Square",
+          "value": "square"
+        },
+        {
+          "label": "Sawtooth",
+          "value": "sawtooth"
+        }
+      ],
+      "value": "sine"
+    },
+    {
+      "id": "a24cd0cbdeeb9efa56eee4d025f003c4",
+      "parentId": "aa9920b0cf4978e0d3ff0264bd58ccfd",
+      "name": "frequency",
+      "unit": "hz",
+      "dataType": "number",
+      "type": "input",
+      "written": "38",
+      "value": 38
+    },
+    {
+      "id": "200e7fb9d2c0a7421daadc62695b4a57",
+      "parentId": "aa9920b0cf4978e0d3ff0264bd58ccfd",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "value": 1
+    },
+    {
+      "id": "adb1c5b6d7184e8311b65b9a9981a9c3",
+      "parentId": "aa9920b0cf4978e0d3ff0264bd58ccfd",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "aa453a23ab99688a887bb7fb3fab85be",
+      "parentId": "55ad4a1b191dd7a5f5079688dccd83d7",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "2766965a31e5bcc40e7cfba39bd04f89",
+      "parentId": "55ad4a1b191dd7a5f5079688dccd83d7",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "afbaa573f349c63262e7108d365a3b3d",
+      "parentId": "42e474c533922bb0ea8ab1fe7387a051",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "44608d599125540508fd870721ad5f3e",
+      "parentId": "42e474c533922bb0ea8ab1fe7387a051",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "written": "0.4",
+      "value": 0.4
+    },
+    {
+      "id": "9dae294f78bacfbc7a54e7d263b1a616",
+      "parentId": "42e474c533922bb0ea8ab1fe7387a051",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "e6c252bc836b13ff43a1f7a9ffd3591b",
+      "parentId": "8343e8111d2072000449f93bda66a0da",
+      "name": "output",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "d4fd80286e4b090f6269c05e1a8dc4da",
+      "parentId": "7f1eafb2125ba0a762cb18f2585a09a3",
+      "name": "input",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "e35d9ecd0be6509b2a432c5d535852c6",
+      "parentId": "7f1eafb2125ba0a762cb18f2585a09a3",
+      "name": "shape",
+      "options": [
+        {
+          "label": "Lowpass",
+          "value": "lowpass"
+        },
+        {
+          "label": "Highpass",
+          "value": "highpass"
+        },
+        {
+          "label": "Bandpass",
+          "value": "bandpass"
+        },
+        {
+          "label": "Lowshelf",
+          "value": "lowshelf"
+        },
+        {
+          "label": "Highshelf",
+          "value": "highshelf"
+        },
+        {
+          "label": "Peaking",
+          "value": "peaking"
+        },
+        {
+          "label": "Notch",
+          "value": "notch"
+        },
+        {
+          "label": "Allpass",
+          "value": "allpass"
+        }
+      ],
+      "dataType": "string",
+      "type": "input",
+      "value": "highpass"
+    },
+    {
+      "id": "f2e7cd993bc4cd6228c1f5a7ef6f5cb2",
+      "parentId": "7f1eafb2125ba0a762cb18f2585a09a3",
+      "name": "frequency",
+      "unit": "hz",
+      "dataType": "number",
+      "type": "input",
+      "written": "1800",
+      "value": 1800
+    },
+    {
+      "id": "e6f04f2bb9c10a452a9abd5c5f6d8d93",
+      "parentId": "7f1eafb2125ba0a762cb18f2585a09a3",
+      "name": "detune",
+      "dataType": "number",
+      "type": "input",
+      "value": 0
+    },
+    {
+      "id": "f1447dfee770660a0304bcdec51490e6",
+      "parentId": "7f1eafb2125ba0a762cb18f2585a09a3",
+      "name": "q",
+      "dataType": "number",
+      "type": "input",
+      "min": 1,
+      "value": 1
+    },
+    {
+      "id": "0220e693e398dc29f7b131d1ace4a5ea",
+      "parentId": "7f1eafb2125ba0a762cb18f2585a09a3",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "value": 0
+    },
+    {
+      "id": "e3b2ab60e0acf66a53799e96fa440a8c",
+      "parentId": "7f1eafb2125ba0a762cb18f2585a09a3",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "01a889842f6a29571bbe1f33770bf349",
+      "parentId": "73d124b33c217ef66cf2cd3a55e692db",
+      "name": "input",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "f153f600361c01e672871e0f1c9b60b0",
+      "parentId": "73d124b33c217ef66cf2cd3a55e692db",
+      "name": "shape",
+      "options": [
+        {
+          "label": "Lowpass",
+          "value": "lowpass"
+        },
+        {
+          "label": "Highpass",
+          "value": "highpass"
+        },
+        {
+          "label": "Bandpass",
+          "value": "bandpass"
+        },
+        {
+          "label": "Lowshelf",
+          "value": "lowshelf"
+        },
+        {
+          "label": "Highshelf",
+          "value": "highshelf"
+        },
+        {
+          "label": "Peaking",
+          "value": "peaking"
+        },
+        {
+          "label": "Notch",
+          "value": "notch"
+        },
+        {
+          "label": "Allpass",
+          "value": "allpass"
+        }
+      ],
+      "dataType": "string",
+      "type": "input",
+      "value": "bandpass"
+    },
+    {
+      "id": "06aa94fe708a357146cdf86fad5a0170",
+      "parentId": "73d124b33c217ef66cf2cd3a55e692db",
+      "name": "frequency",
+      "unit": "hz",
+      "dataType": "number",
+      "type": "input",
+      "written": "5000",
+      "value": 5000
+    },
+    {
+      "id": "10ae7cde184a97ef288ce0949cf6ac76",
+      "parentId": "73d124b33c217ef66cf2cd3a55e692db",
+      "name": "detune",
+      "dataType": "number",
+      "type": "input",
+      "value": 0
+    },
+    {
+      "id": "18d5beeb9308a77442400e9286ec472a",
+      "parentId": "73d124b33c217ef66cf2cd3a55e692db",
+      "name": "q",
+      "dataType": "number",
+      "type": "input",
+      "min": 1,
+      "written": "0.7",
+      "value": 0.7
+    },
+    {
+      "id": "8bdc1e2c6dadc65852b7b8c324a8989c",
+      "parentId": "73d124b33c217ef66cf2cd3a55e692db",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "value": 0
+    },
+    {
+      "id": "3c8184391fb0655fae281a269bc6e524",
+      "parentId": "73d124b33c217ef66cf2cd3a55e692db",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "95a292ced73f43bb06b872a9be07fdb4",
+      "parentId": "5766b3780491735a396a311354f3f07f",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "67ff5801eb1b7c069116e62bec7ca426",
+      "parentId": "5766b3780491735a396a311354f3f07f",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "written": "0",
+      "value": 0
+    },
+    {
+      "id": "032b508be2f993dc16e5fb3c51d93b4a",
+      "parentId": "5766b3780491735a396a311354f3f07f",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "1839d9e1530d6439f92e214d54048c56",
+      "parentId": "c32ab1b6707e6e416bbc80d1db8d3d95",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "0bae79918bac1dab97f038c7ca960238",
+      "parentId": "c32ab1b6707e6e416bbc80d1db8d3d95",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "21ca74d137ed19c9f26dd25c6c2a1ba0",
+      "parentId": "aa4fc4fa6af0d2f24887390bd6e3241b",
+      "name": "shape",
+      "dataType": "string",
+      "type": "input",
+      "options": [
+        {
+          "label": "Sine",
+          "value": "sine"
+        },
+        {
+          "label": "Triangle",
+          "value": "triangle"
+        },
+        {
+          "label": "Square",
+          "value": "square"
+        },
+        {
+          "label": "Sawtooth",
+          "value": "sawtooth"
+        }
+      ],
+      "value": "triangle"
+    },
+    {
+      "id": "a4865e83f2cc9ace80fa40e8dfdc58f3",
+      "parentId": "aa4fc4fa6af0d2f24887390bd6e3241b",
+      "name": "frequency",
+      "unit": "hz",
+      "dataType": "number",
+      "type": "input",
+      "written": "185",
+      "value": 185
+    },
+    {
+      "id": "8000e71c65017dfc98ce1ea85a8a562c",
+      "parentId": "aa4fc4fa6af0d2f24887390bd6e3241b",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "value": 1
+    },
+    {
+      "id": "9d14aa850141f4f9fb71474ebe3bff4c",
+      "parentId": "aa4fc4fa6af0d2f24887390bd6e3241b",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "d0da91c52629b8064ffd7261ba2ae8de",
+      "parentId": "d99020c52750e68dc7071f62c4f0f05a",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "b142a4f2afa50e0323152885e11793f4",
+      "parentId": "d99020c52750e68dc7071f62c4f0f05a",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "written": "0",
+      "value": 0
+    },
+    {
+      "id": "40866a29fef823dcc85e4f2c6531db7f",
+      "parentId": "d99020c52750e68dc7071f62c4f0f05a",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "34c76803a64b8446d9d46056b0433b23",
+      "parentId": "5438435c37cc756e6fcb076890e862d3",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "69e9bde2b69e756fab86bb1aed29ece3",
+      "parentId": "5438435c37cc756e6fcb076890e862d3",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "a087b8c0d1a4942c6de8726cbc6e6598",
+      "parentId": "5f0e8c53fdda6cd3fcdcf6e49446741b",
+      "name": "input",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "2a7d0d232a9f0c8a023cfee38fff5e29",
+      "parentId": "5f0e8c53fdda6cd3fcdcf6e49446741b",
+      "name": "attack",
+      "unit": "s",
+      "type": "input",
+      "dataType": "number",
+      "written": "1ms",
+      "value": 0.001
+    },
+    {
+      "id": "38f8901d355080b25c169dbb294f4e25",
+      "parentId": "5f0e8c53fdda6cd3fcdcf6e49446741b",
+      "name": "decay",
+      "unit": "s",
+      "type": "input",
+      "dataType": "number",
+      "written": "180ms",
+      "value": 0.18
+    },
+    {
+      "id": "9c659fcdd1846bd08017ae4551e89be7",
+      "parentId": "5f0e8c53fdda6cd3fcdcf6e49446741b",
+      "name": "sustain",
+      "type": "input",
+      "dataType": "number",
+      "written": "0",
+      "value": 0
+    },
+    {
+      "id": "0eaa12d2e8c88d7ee684f72ebd7eb7d1",
+      "parentId": "5f0e8c53fdda6cd3fcdcf6e49446741b",
+      "name": "release",
+      "unit": "s",
+      "type": "input",
+      "dataType": "number",
+      "written": "150ms",
+      "value": 0.15
+    },
+    {
+      "id": "916450bf5711e88583ae8830bd835788",
+      "parentId": "5f0e8c53fdda6cd3fcdcf6e49446741b",
+      "name": "output",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "c003de44447fcb7f8e360010f31aa6aa",
+      "parentId": "d180bf67e2ab9281e334045b284a7860",
+      "name": "input",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "2277f8271cbd190327f2a6f204ce0b57",
+      "parentId": "d180bf67e2ab9281e334045b284a7860",
+      "name": "attack",
+      "unit": "s",
+      "type": "input",
+      "dataType": "number",
+      "written": "1ms",
+      "value": 0.001
+    },
+    {
+      "id": "227daf7a54c2ad295cecced01e05d785",
+      "parentId": "d180bf67e2ab9281e334045b284a7860",
+      "name": "decay",
+      "unit": "s",
+      "type": "input",
+      "dataType": "number",
+      "written": "70ms",
+      "value": 0.07
+    },
+    {
+      "id": "65fbf11e126a61270dd28405fec8e380",
+      "parentId": "d180bf67e2ab9281e334045b284a7860",
+      "name": "sustain",
+      "type": "input",
+      "dataType": "number",
+      "written": "0",
+      "value": 0
+    },
+    {
+      "id": "51e7b0804a1aeb17bf3dc98046cd9505",
+      "parentId": "d180bf67e2ab9281e334045b284a7860",
+      "name": "release",
+      "unit": "s",
+      "type": "input",
+      "dataType": "number",
+      "written": "60ms",
+      "value": 0.06
+    },
+    {
+      "id": "2b9175abc67ef99350845dc249ca03e2",
+      "parentId": "d180bf67e2ab9281e334045b284a7860",
+      "name": "output",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "8a327cb2e36505d285926b52d1f47248",
+      "parentId": "038c4e9a9b853fa763d1e4f65bea62d9",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "7cafe4767ac5e6097195e30eded65bb2",
+      "parentId": "038c4e9a9b853fa763d1e4f65bea62d9",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "f341fb6eefa8c34c5264980d9d657ba8",
+      "parentId": "6ecce38f713d9d123ebdf8524bfd9a09",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "cdc31da9b9a72b54f5f1f97f6709ab9d",
+      "parentId": "6ecce38f713d9d123ebdf8524bfd9a09",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "written": "0.4",
+      "value": 0.4
+    },
+    {
+      "id": "1bd5700dcd2894d22621276594d125d8",
+      "parentId": "6ecce38f713d9d123ebdf8524bfd9a09",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    }
+  ],
+  "edges": [
+    {
+      "src": "da3e6b14bbdd6ccc245484a3e03eb75d",
+      "dst": "7958650e03e5bb5ddf81d929e9e712af"
+    },
+    {
+      "src": "da3e6b14bbdd6ccc245484a3e03eb75d",
+      "dst": "b145a97d11fcfa7c2b433c46a7323a15"
+    },
+    {
+      "src": "da3e6b14bbdd6ccc245484a3e03eb75d",
+      "dst": "801d2e6f868fa1f040a29fa0ece90673"
+    },
+    {
+      "src": "092f9bf9f319cfe73b7a41a61025ae4b",
+      "dst": "b7a3042c811df5af65fffed2c57af07f"
+    },
+    {
+      "src": "209986a1648d09a1368e42cab0fe7862",
+      "dst": "c53b8c2a6107000d9f8361d83692889e"
+    },
+    {
+      "src": "63af94e1be9a50bcbc895ba822a76a54",
+      "dst": "a3d4f68189182fe74e7fd74e76363875"
+    },
+    {
+      "src": "4385a91fb4e3a840327795ba64148f85",
+      "dst": "cb9403cf80b5cc40e25f15b292b03149"
+    },
+    {
+      "src": "393803113cf14bfa4586cbd7e4be9902",
+      "dst": "aa8e79a1000038142ff568e98e86c77e"
+    },
+    {
+      "src": "6120ea695736caf21b79e1fdf2833ffd",
+      "dst": "22e85d9434df18fdec673087d7f2faff"
+    },
+    {
+      "src": "af8e27c6638fdc8f17787503cb31c30c",
+      "dst": "aad4352bcb70f849c751eafae53041d2"
+    },
+    {
+      "src": "688f5f5468c9dba7c3c3f327fb39b125",
+      "dst": "18ba44532f6f596cc6224fcb26f8169c"
+    },
+    {
+      "src": "4bcb3b379445a286320c6d00a7d3a7ad",
+      "dst": "9e98024a183a020f4d9b992cdcb246d6"
+    },
+    {
+      "src": "0891e779b752334e1330b266956abf14",
+      "dst": "7efca0e7512453beeba6892a38672911"
+    },
+    {
+      "src": "89ab79a42846b39c123333aac4db9c58",
+      "dst": "f2e8be5b16c01a42994cdd12fa260676"
+    },
+    {
+      "src": "223d872ab411bcd65f5e5c57a64e023d",
+      "dst": "169c7843120af29d6146e655e4df323d"
+    },
+    {
+      "src": "867b1d3da3bd7d90d155749429bd108f",
+      "dst": "ed64fb67087ac09a2e870b86c52ea44a"
+    },
+    {
+      "src": "6f4f73927cffe8e28052434a98d766f8",
+      "dst": "9a84d6889eb82644ec3f7fdeca026613"
+    },
+    {
+      "src": "8cd75b607e2bed7d78ecac468e3791dc",
+      "dst": "918c98acbaa9376ca1ff87f1adc2df42"
+    },
+    {
+      "src": "867b1d3da3bd7d90d155749429bd108f",
+      "dst": "89043ee1c3e081ab8b9795ddbdda1936"
+    },
+    {
+      "src": "09452d2bb4cb736697f09f1574c6dd89",
+      "dst": "8beb87a86f1cb238c75c92f96dd6c940"
+    },
+    {
+      "src": "e8b0bdcbb7986fcf694427336bf8911b",
+      "dst": "a24cd0cbdeeb9efa56eee4d025f003c4"
+    },
+    {
+      "src": "adb1c5b6d7184e8311b65b9a9981a9c3",
+      "dst": "fb2f7111d4abc1033445c967ff1c6a6c"
+    },
+    {
+      "src": "2766965a31e5bcc40e7cfba39bd04f89",
+      "dst": "afbaa573f349c63262e7108d365a3b3d"
+    },
+    {
+      "src": "9dae294f78bacfbc7a54e7d263b1a616",
+      "dst": "110e169e8232edac2b68a269aa7c9c76"
+    },
+    {
+      "src": "9a64f3c1e1f35baebdaa155322f0fdfa",
+      "dst": "37f056d752bf342986311e99e175274d"
+    },
+    {
+      "src": "0809a6e6e64af63c0b3f909be37fbfb6",
+      "dst": "aa453a23ab99688a887bb7fb3fab85be"
+    },
+    {
+      "src": "85b762c4a55bf310703eaada23b248a4",
+      "dst": "f2e8be5b16c01a42994cdd12fa260676"
+    },
+    {
+      "src": "e6c252bc836b13ff43a1f7a9ffd3591b",
+      "dst": "d4fd80286e4b090f6269c05e1a8dc4da"
+    },
+    {
+      "src": "e3b2ab60e0acf66a53799e96fa440a8c",
+      "dst": "01a889842f6a29571bbe1f33770bf349"
+    },
+    {
+      "src": "3c8184391fb0655fae281a269bc6e524",
+      "dst": "95a292ced73f43bb06b872a9be07fdb4"
+    },
+    {
+      "src": "032b508be2f993dc16e5fb3c51d93b4a",
+      "dst": "1839d9e1530d6439f92e214d54048c56"
+    },
+    {
+      "src": "9d14aa850141f4f9fb71474ebe3bff4c",
+      "dst": "d0da91c52629b8064ffd7261ba2ae8de"
+    },
+    {
+      "src": "40866a29fef823dcc85e4f2c6531db7f",
+      "dst": "1839d9e1530d6439f92e214d54048c56"
+    },
+    {
+      "src": "69e9bde2b69e756fab86bb1aed29ece3",
+      "dst": "a087b8c0d1a4942c6de8726cbc6e6598"
+    },
+    {
+      "src": "916450bf5711e88583ae8830bd835788",
+      "dst": "67ff5801eb1b7c069116e62bec7ca426"
+    },
+    {
+      "src": "69e9bde2b69e756fab86bb1aed29ece3",
+      "dst": "c003de44447fcb7f8e360010f31aa6aa"
+    },
+    {
+      "src": "2b9175abc67ef99350845dc249ca03e2",
+      "dst": "b142a4f2afa50e0323152885e11793f4"
+    },
+    {
+      "src": "7cafe4767ac5e6097195e30eded65bb2",
+      "dst": "f341fb6eefa8c34c5264980d9d657ba8"
+    },
+    {
+      "src": "1bd5700dcd2894d22621276594d125d8",
+      "dst": "9c659fcdd1846bd08017ae4551e89be7"
+    },
+    {
+      "src": "d1f19b493b525c8d8c0cf230b692d221",
+      "dst": "34c76803a64b8446d9d46056b0433b23"
+    },
+    {
+      "src": "22442521ad26192f2e79a22fd9438ffe",
+      "dst": "8a327cb2e36505d285926b52d1f47248"
+    },
+    {
+      "src": "0bae79918bac1dab97f038c7ca960238",
+      "dst": "f2e8be5b16c01a42994cdd12fa260676"
+    }
+  ],
+  "definitions": {
+    "kick": [
+      [
+        {
+          "action": "create",
+          "quantity": 1,
+          "node": "inlet",
+          "label": "gate",
+          "params": null
+        },
+        {
+          "action": "connect",
+          "type": "M1"
+        },
+        {
+          "action": "create",
+          "quantity": 1,
+          "node": "adsr",
+          "label": "amp",
+          "params": [
+            {
+              "name": "attack",
+              "value": {
+                "type": "unit",
+                "unit": "ms",
+                "expr": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "written": "1ms"
+            },
+            {
+              "name": "decay",
+              "value": {
+                "type": "unit",
+                "unit": "ms",
+                "expr": {
+                  "type": "number",
+                  "value": 350
+                }
+              },
+              "written": "350ms"
+            },
+            {
+              "name": "sustain",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "written": "0"
+            },
+            {
+              "name": "release",
+              "value": {
+                "type": "unit",
+                "unit": "ms",
+                "expr": {
+                  "type": "number",
+                  "value": 100
+                }
+              },
+              "written": "100ms"
+            }
+          ]
+        },
+        {
+          "action": "connect",
+          "type": "M1",
+          "inlet": "gain"
+        },
+        {
+          "action": "create",
+          "quantity": 1,
+          "node": "gain",
+          "label": "vca",
+          "params": [
+            {
+              "name": "gain",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "written": "0"
+            }
+          ]
+        },
+        {
+          "action": "connect",
+          "type": "M1"
+        },
+        {
+          "action": "create",
+          "quantity": 1,
+          "node": "outlet",
+          "label": null,
+          "params": null
+        }
+      ],
+      [
+        {
+          "action": "select",
+          "node": "inlet",
+          "label": "gate",
+          "params": null
+        },
+        {
+          "action": "connect",
+          "type": "M1"
+        },
+        {
+          "action": "create",
+          "quantity": 1,
+          "node": "adsr",
+          "label": "pitch",
+          "params": [
+            {
+              "name": "attack",
+              "value": {
+                "type": "unit",
+                "unit": "ms",
+                "expr": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "written": "1ms"
+            },
+            {
+              "name": "decay",
+              "value": {
+                "type": "unit",
+                "unit": "ms",
+                "expr": {
+                  "type": "number",
+                  "value": 40
+                }
+              },
+              "written": "40ms"
+            },
+            {
+              "name": "sustain",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "written": "0"
+            },
+            {
+              "name": "release",
+              "value": {
+                "type": "unit",
+                "unit": "ms",
+                "expr": {
+                  "type": "number",
+                  "value": 40
+                }
+              },
+              "written": "40ms"
+            }
+          ]
+        },
+        {
+          "action": "connect",
+          "type": "M1"
+        },
+        {
+          "action": "create",
+          "quantity": 1,
+          "node": "gain",
+          "label": "depth",
+          "params": [
+            {
+              "name": "gain",
+              "value": {
+                "type": "number",
+                "value": 180
+              },
+              "written": "180"
+            }
+          ]
+        },
+        {
+          "action": "connect",
+          "type": "M1",
+          "inlet": "frequency"
+        },
+        {
+          "action": "create",
+          "quantity": 1,
+          "node": "osc",
+          "label": "body",
+          "params": [
+            {
+              "name": "shape",
+              "value": {
+                "type": "symbol",
+                "value": "sine"
+              },
+              "written": "sine"
+            },
+            {
+              "name": "frequency",
+              "value": {
+                "type": "number",
+                "value": 48
+              },
+              "written": "48"
+            }
+          ]
+        },
+        {
+          "action": "connect",
+          "type": "M1"
+        },
+        {
+          "action": "select",
+          "node": "gain",
+          "label": "vca",
+          "params": null
+        }
+      ],
+      [
+        {
+          "action": "create",
+          "quantity": 1,
+          "node": "inlet",
+          "label": "accent",
+          "params": null
+        },
+        {
+          "action": "connect",
+          "type": "M1"
+        },
+        {
+          "action": "create",
+          "quantity": 1,
+          "node": "gain",
+          "label": null,
+          "params": [
+            {
+              "name": "gain",
+              "value": {
+                "type": "number",
+                "value": 0.4
+              },
+              "written": "0.4"
+            }
+          ]
+        },
+        {
+          "action": "connect",
+          "type": "M1",
+          "inlet": "sustain"
+        },
+        {
+          "action": "select",
+          "node": "adsr",
+          "label": "amp",
+          "params": null
+        }
+      ]
+    ],
+    "snare": [
+      [
+        {
+          "action": "create",
+          "quantity": 1,
+          "node": "noise",
+          "label": null,
+          "params": null
+        },
+        {
+          "action": "connect",
+          "type": "M1"
+        },
+        {
+          "action": "create",
+          "quantity": 1,
+          "node": "filter",
+          "label": "hp",
+          "params": [
+            {
+              "name": "shape",
+              "value": {
+                "type": "symbol",
+                "value": "highpass"
+              },
+              "written": "highpass"
+            },
+            {
+              "name": "frequency",
+              "value": {
+                "type": "number",
+                "value": 1800
+              },
+              "written": "1800"
+            }
+          ]
+        },
+        {
+          "action": "connect",
+          "type": "M1"
+        },
+        {
+          "action": "create",
+          "quantity": 1,
+          "node": "filter",
+          "label": "bp",
+          "params": [
+            {
+              "name": "shape",
+              "value": {
+                "type": "symbol",
+                "value": "bandpass"
+              },
+              "written": "bandpass"
+            },
+            {
+              "name": "frequency",
+              "value": {
+                "type": "number",
+                "value": 5000
+              },
+              "written": "5000"
+            },
+            {
+              "name": "q",
+              "value": {
+                "type": "number",
+                "value": 0.7
+              },
+              "written": "0.7"
+            }
+          ]
+        },
+        {
+          "action": "connect",
+          "type": "M1"
+        },
+        {
+          "action": "create",
+          "quantity": 1,
+          "node": "gain",
+          "label": "snap",
+          "params": [
+            {
+              "name": "gain",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "written": "0"
+            }
+          ]
+        },
+        {
+          "action": "connect",
+          "type": "M1"
+        },
+        {
+          "action": "create",
+          "quantity": 1,
+          "node": "outlet",
+          "label": null,
+          "params": null
+        }
+      ],
+      [
+        {
+          "action": "create",
+          "quantity": 1,
+          "node": "osc",
+          "label": "body",
+          "params": [
+            {
+              "name": "shape",
+              "value": {
+                "type": "symbol",
+                "value": "triangle"
+              },
+              "written": "triangle"
+            },
+            {
+              "name": "frequency",
+              "value": {
+                "type": "number",
+                "value": 185
+              },
+              "written": "185"
+            }
+          ]
+        },
+        {
+          "action": "connect",
+          "type": "M1"
+        },
+        {
+          "action": "create",
+          "quantity": 1,
+          "node": "gain",
+          "label": "tone",
+          "params": [
+            {
+              "name": "gain",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "written": "0"
+            }
+          ]
+        },
+        {
+          "action": "connect",
+          "type": "M1"
+        },
+        {
+          "action": "select",
+          "node": "outlet",
+          "label": null,
+          "params": null
+        }
+      ],
+      [
+        {
+          "action": "create",
+          "quantity": 1,
+          "node": "inlet",
+          "label": "gate",
+          "params": null
+        },
+        {
+          "action": "connect",
+          "type": "M1"
+        },
+        {
+          "action": "create",
+          "quantity": 1,
+          "node": "adsr",
+          "label": "snap",
+          "params": [
+            {
+              "name": "attack",
+              "value": {
+                "type": "unit",
+                "unit": "ms",
+                "expr": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "written": "1ms"
+            },
+            {
+              "name": "decay",
+              "value": {
+                "type": "unit",
+                "unit": "ms",
+                "expr": {
+                  "type": "number",
+                  "value": 180
+                }
+              },
+              "written": "180ms"
+            },
+            {
+              "name": "sustain",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "written": "0"
+            },
+            {
+              "name": "release",
+              "value": {
+                "type": "unit",
+                "unit": "ms",
+                "expr": {
+                  "type": "number",
+                  "value": 150
+                }
+              },
+              "written": "150ms"
+            }
+          ]
+        },
+        {
+          "action": "connect",
+          "type": "M1",
+          "inlet": "gain"
+        },
+        {
+          "action": "select",
+          "node": "gain",
+          "label": "snap",
+          "params": null
+        }
+      ],
+      [
+        {
+          "action": "select",
+          "node": "inlet",
+          "label": "gate",
+          "params": null
+        },
+        {
+          "action": "connect",
+          "type": "M1"
+        },
+        {
+          "action": "create",
+          "quantity": 1,
+          "node": "adsr",
+          "label": "tone",
+          "params": [
+            {
+              "name": "attack",
+              "value": {
+                "type": "unit",
+                "unit": "ms",
+                "expr": {
+                  "type": "number",
+                  "value": 1
+                }
+              },
+              "written": "1ms"
+            },
+            {
+              "name": "decay",
+              "value": {
+                "type": "unit",
+                "unit": "ms",
+                "expr": {
+                  "type": "number",
+                  "value": 70
+                }
+              },
+              "written": "70ms"
+            },
+            {
+              "name": "sustain",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "written": "0"
+            },
+            {
+              "name": "release",
+              "value": {
+                "type": "unit",
+                "unit": "ms",
+                "expr": {
+                  "type": "number",
+                  "value": 60
+                }
+              },
+              "written": "60ms"
+            }
+          ]
+        },
+        {
+          "action": "connect",
+          "type": "M1",
+          "inlet": "gain"
+        },
+        {
+          "action": "select",
+          "node": "gain",
+          "label": "tone",
+          "params": null
+        }
+      ],
+      [
+        {
+          "action": "create",
+          "quantity": 1,
+          "node": "inlet",
+          "label": "accent",
+          "params": null
+        },
+        {
+          "action": "connect",
+          "type": "M1"
+        },
+        {
+          "action": "create",
+          "quantity": 1,
+          "node": "gain",
+          "label": null,
+          "params": [
+            {
+              "name": "gain",
+              "value": {
+                "type": "number",
+                "value": 0.4
+              },
+              "written": "0.4"
+            }
+          ]
+        },
+        {
+          "action": "connect",
+          "type": "M1",
+          "inlet": "sustain"
+        },
+        {
+          "action": "select",
+          "node": "adsr",
+          "label": "snap",
+          "params": null
+        }
+      ]
+    ]
+  },
+  "modules": {
+    "euclid": {
+      "package": "@t4sty/cecile-euclid",
+      "version": "2.0.0",
+      "kind": "worklet",
+      "integrity": "sha256-nei21jDyXvip2Fkxqa955EG3gn/PW0DdRwIVZ7m6THY="
+    }
+  }
+}
